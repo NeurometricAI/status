@@ -11,8 +11,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 211,
-    "timeDay": 189,
-    "timeWeek": 181,
+    "timeDay": 186,
+    "timeWeek": 182,
     "timeMonth": 184,
     "timeYear": 211,
     "dailyMinutesDown": {
@@ -32,8 +32,8 @@
     "uptimeYear": "100.00%",
     "time": 287,
     "timeDay": 279,
-    "timeWeek": 263,
-    "timeMonth": 268,
+    "timeWeek": 264,
+    "timeMonth": 269,
     "timeYear": 287,
     "dailyMinutesDown": {
       "2026-09-21": 2
@@ -51,8 +51,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 357,
-    "timeDay": 329,
-    "timeWeek": 332,
+    "timeDay": 321,
+    "timeWeek": 333,
     "timeMonth": 325,
     "timeYear": 357,
     "dailyMinutesDown": {
@@ -65,19 +65,20 @@
     "url": "https://marketplace.neurometric.ai",
     "icon": "https://icons.duckduckgo.com/ip3/marketplace.neurometric.ai.ico",
     "slug": "slm-marketplace",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.68%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 422,
-    "timeDay": 1528,
-    "timeWeek": 1403,
-    "timeMonth": 584,
-    "timeYear": 422,
+    "time": 427,
+    "timeDay": 1511,
+    "timeWeek": 1447,
+    "timeMonth": 599,
+    "timeYear": 427,
     "dailyMinutesDown": {
-      "2026-09-21": 2
+      "2026-09-21": 2,
+      "2026-12-21": 5
     }
   },
   {
@@ -92,8 +93,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 466,
-    "timeDay": 474,
-    "timeWeek": 439,
+    "timeDay": 460,
+    "timeWeek": 441,
     "timeMonth": 443,
     "timeYear": 466,
     "dailyMinutesDown": {}
@@ -109,11 +110,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
-    "time": 786,
-    "timeDay": 496,
+    "time": 785,
+    "timeDay": 494,
     "timeWeek": 512,
     "timeMonth": 500,
-    "timeYear": 786,
+    "timeYear": 785,
     "dailyMinutesDown": {
       "2026-09-21": 18,
       "2026-11-06": 46
@@ -131,9 +132,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 315,
-    "timeDay": 316,
-    "timeWeek": 297,
-    "timeMonth": 300,
+    "timeDay": 315,
+    "timeWeek": 299,
+    "timeMonth": 301,
     "timeYear": 315,
     "dailyMinutesDown": {}
   }
